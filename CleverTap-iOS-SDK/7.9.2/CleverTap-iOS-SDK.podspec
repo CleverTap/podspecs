@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
 s.name                      = "CleverTap-iOS-SDK"
-s.version                   = `cat sdk-version.txt`
+s.version                   = "7.9.2"
 s.summary                   = "The CleverTap iOS SDK for App Analytics and Engagement."
 s.description               = <<-DESC
                               The CleverTap iOS SDK for App Analytics and Engagement.
